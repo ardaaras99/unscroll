@@ -1,0 +1,9 @@
+services:
+  unscroll:
+    build: .
+    ports:
+      - "4545:4545"
+    env_file: .env
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
